@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="">
+</head>
+<!-- <script>
+    alert("lora");
+mode = prompt("black = b or white = w")
+if (mode === "b"){
+    hld = "black" ;
+    }
+ else{
+    hld = "white"
+ }   
+console.log(hld)
+</script> -->
+<style>
+    body {
+        background-image: none;
+        background-color: black;
+    }
+    .d
+        {
+            color: bisque;
+ margin: 20px;
+ padding: 20px;
+            background-color: rgb(95, 83, 75);
+
+    }
+li{
+    color: antiquewhite;
+}
+
+
+.kj{
+background-color: bisque;
+width: 400px;
+height: 400px;
+border: solid black;
+
+
+
+
+}
+
+#lo3 , button{
+    background-color: blueviolet;
+    border-radius: 50%;
+width: 100px;
+    height: 100px;
+    border: solid red;
+}
+
+.dark{
+    background-color: black;
+}
+.light{
+    background-color: white;
+}
+
+
+
+</style>
+
+<body>
+<!-- 
+    <nav>
+        <a href="#">HOME</a>
+        <a href="#">SHOP</a>
+        <a href="#">ABOUT</a>
+        <a href="#">CONTACT</a>
+    </nav>
+    <div>
+        <button onclick="mode">color</button>
+    </div>
+
+<div>
+    <h1 id="asa">Heloo</h1>
+</div>
+ <div>
+    <button  class="butt">click me !
+    </button>
+ </div>
+
+<div>
+
+    <h3 class="butt">helo</h3>
+</div>
+
+<p >Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quam facere incidunt delectus enim, officiis et iure sapiente quod fuga autem laboriosam expedita laborum rerum veritatis aut. Qui voluptas eligendi eveniet?</p> -->
+
+<!-- <div >
+    <div class="d" id="jaga" ><b>Fruits</b></div>
+    <div id="jag">
+    <ol>
+        <li>Mango</li>
+        <li>Apple</li>
+        <li>Oranges</li>
+        <li>mattar</li>
+    </ol>
+</div>
+</div>
+<button  onclick="tsy()"> Click me !</button>
+<button  ondblclick="asad2()"> Click me !  2 times</button> -->
+    <!-- <div class="kj"  onmouseover="asad3()" > -->
+
+
+    <!-- <button onmouseover="ts()">Click kro !!!!</button> -->
+
+
+<!-- </div>
+<button id="lol">lol  !!1</button>
+<button id="lo2">lol  !!2</button>
+<button id="lo3">lol 3!!</button>
+<button id="l4"></button>
+<input type="number"> -->
+
+
+</body>
+<script>
+//      let cur = "light"
+// const asad =()=> {console.log("main hon")
+
+// }
+// const asad2 =()=> {
+//     alert("masla ho gaya bc ")
+//     console.log("main hon")
+
+// }
+// // const asad3 =()=> {
+// //     alert("u are inside div  ")
+// //     console.log("main hon")
+
+// // }
+
+// let lol = document.querySelector("#lol")
+// lol.onclick = ()=>{
+//     alert("sir !!")
+//     let jaga = document.querySelector("#jaga")
+//     jaga.innerHTML="<i><b>Fruits</b></i>"
+
+// }
+// let lo2 = document.querySelector("#lo2")
+// lo2.onclick = ()=>{
+//     alert("sir !!")
+//     let jag = document.querySelector("#jag")
+//     jag.innerHTML="<ul><li>Mango</li><li>Apple</li><li>Oranges</li><li>mattar</li></ol>"
+
+// }
+// let lo3 = document.querySelector("#lo3")
+// lo3.onclick = (event)=>{
+// console.log(event)
+// console.log(event.type)
+// console.log(event.target)
+// console.log(event.clientX , event.clientY)
+// }
+
+// const asad3  =()=>{
+// console.log(event)
+// console.log(event.type)
+// console.log(event.target)
+// console.log(event.clientX , event.clientY)
+// }
+
+// const ts =() =>{
+//     let test = document.querySelector("body")
+//     if(test.style.backgroundColor == "black"){
+// test.style.backgroundColor = "green"
+//     }
+//     else{
+
+// test.style.backgroundColor = "black"}
+// console.log("else")
+// }
+
+
+// let l4 = document.querySelector("#l4")
+// // l4.onclick = (event)=>{
+// // console.log(event)
+// // console.log(event.type)
+// // console.log(event.target)
+// // console.log(event.clientX , event.clientY)
+// // }
+
+// l4.addEventListener("click" , ts)
+
+// l4.addEventListener("dblclick" , asad2 )
+// let test = document.querySelector("body")
+  
+
+// const tsy =() =>{
+    
+  
+//     if(cur === "dark"){
+//         cur = "light"
+
+//         test.classList.add("light")
+//         console.log("if !!")
+
+//     }
+//     else{
+// cur = "dark"
+// // test.style.backgroundColor = "black"
+// test.classList.add("dark")  
+// console.log("else !!")
+// }   
+
+// }
+
+
+
+// // l4.addEventListener("dblclick" , asad2())
+// // l4.addEventListener("mouseover" , asad3())
+
+
+// const pc ={
+// name : "pc",
+// price: 10 ,
+// company: function(){
+//     console.log(`the price of ${this.name} is ${this.price}`)
+// }
+// }
+// // class 
+
+// class car {
+//     constructor(brand , milage){
+//         this.brand = brand
+//         this.milage = milage
+//     }
+//     start(){
+//         console.log("car is starting")
+//     }
+//     stop(){
+//         console.log("car is stopping")
+//     }
+//     drive(){
+//         console.log("car is driving")
+//     }
+ 
+//     // getBrand(){
+//     //     return this.brand
+//     // }
+// }
+//  let toyota = new car("toyota" , 10)
+// let honda = new car("honda" , 20)
+// let bmw = new car("bmw" , 30)
+
+
+
+
+
+
+console.log("one")
+console.log("two")
+setTimeout(()=>{
+    console.log("three")
+}, 10000)
+console.log("four")
+
+
+
+
+
+
+
+
+
+// const ts =() =>{
+//     let test = document.querySelector("body")
+//     if(test.style.backgroundColor == "black"){
+// test.style.backgroundColor = "green"
+//     }
+//     else{
+
+// test.style.backgroundColor = "black"}
+// console.log("else")
+// }
+
+
+// event listeners
+
+
+
+
+
+
+
+
+
+
+
+// let test = document.querySelector(".d")
+// // let style =
+// test.style.backgroundColor = "GREEN"
+// test.style.fontSize = "40px"
+// test.innerText = "FFruitS"
+// console.dir(style)
+
+
+// // let style = document.createElement("button")
+// let style = document.createElement("h1")
+// style.innerHTML = "<b>The fruits are bellow !! </b>"
+// style.style.backgroundColor = "pink"
+// console.log(style)
+// let jaga = document.querySelector("body")
+// // let jaga = document.querySelectorAll(".d")
+// // jaga.append(style)
+// jaga.prepend(style)
+// let rem = document.querySelector("ol")
+// rem.remove()
+
+
+// let test = document.querySelector(".d")
+// // let test = document.querySelectorAll("div")
+// let change = test.setAttribute("classname" , "lol")
+// console.log(change)
+
+
+// console.dir(test)
+
+
+// let kaam = document.querySelector("div")
+// console.dir(kaam)
+
+// event handelling
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// let hed = document.getElementById("asa")
+// console.log(hed)
+// console.dir(hed)
+
+// let but = document.getElementsByClassName("butt")
+// console.log(but)
+// console.dir(but)
+
+// let tg = document.getElementsByTagName("p")
+// console.log(tg)
+// console.dir(tg)
+
+
+// let qurey = document.querySelector("p")  // it will only show 1st para it detect 
+// console.dir(qurey)
+
+// let qurall = document.querySelectorAll(".butt")
+// console.dir(qurall)
+
+// let qurall2 = document.querySelectorAll("p")
+// console.dir(qurall2)
+
+// let qurall3 = document.querySelectorAll("#asa")
+// console.dir(qurall3)
+
+//  let asad = hed.tagName 
+// console.log(asad)
+
+
+
+
+
+
+
+
+    //     const student = {
+    //         name: "abu",
+    //         age: 20,
+    //         rollno: 4,
+    //     ispass: false
+    //     }
+
+
+    //     const products ={
+    //         title:"lund lelo",
+    //         image: "https://th.bing.com/th?id=OIP.cBNiuId-TDmOpDHemFjKewHaHk&w=247&h=252&c=8&rs=1&qlt=90&o=6&pid=3.1&rm=2"  ,
+    //         price: 2500,
+    //         rating: 5,
+    //         offer:"20%off"
+
+    //     }
+    //     student.rollno += 1
+
+    //     console.log(student.rollno)
+    //     console.log (products)
+
+    // const profile={
+    //     profilepic: "" ,
+    //     profilename: "Asadullah Chodry" ,
+    //     totpost: 100049,
+    //     totfolower:99999,
+    //     description:"neuferergeoeurhjvbugeaunvuinuerrinvt",
+    //     links :"lund per nahi aao",
+    //     isfollow: false
+    // }
+    // let a = 10
+    // let b = 20
+    // let c = a+b
+    // console.log(c)
+    // let d = a/b
+    // console.log(d)
+    // let e = a*b
+    // console.log(e)
+    // let f = a**b
+    // console.log(f)
+    // let g = a % b
+    // console.log(g)
+    // let j = 10
+    // let x = j++
+    // console.log(x)
+    // let i = 10
+    // let y = --i
+    // console.log(y)
+
+    // console.log("you name is " + profile.profilename)
+    // console.log("you have " + profile.totpost + "post")
+    // console.log("you have " + profile.totfolower + "folower")
+    // console.log("you have " + profile.description + "description")
+    // console.log("you have " + profile.links + "links")
+    // console.log("you have " + profile.isfollow + "isfollow")    
+
+    // console.log("!== is means not equal to and type ")
+    // console.log("=== is means not equal and type  ")
+    // console.log("5 == 6"  , 5 == 6)
+    // console.log("5 === 6"  , 5 === 6)
+    // console.log("5 != 6"  , 5 != 6)
+    // console.log("5 !== 6"  , 5 !== 6)
+    // console.log("5 > 6"  , 5 > 6)
+    // console.log("5 < 6"  , 5 < 6)
+    // console.log("5 >= 6"  , 5 >= 6)
+    // console.log("5 <= 6"  , 5 <= 6)
+    // console.log("&& is logical and ( x)")
+    // console.log("  ll  is logical or  ( + )")
+    // console.log(" ! not" )
+
+    // let color;
+    // let mode
+    // if (mode === "dark-mode"){
+    //     color = "black" ;
+    //     }
+    //  else{
+    //     color = "white"
+    //  }   
+    // console.log(color)
+    // const ex = 'papayas'
+    // switch (ex) {
+    // case 'Oranges':
+    // console.log("lora")
+    // break;
+    // }
+    // alert("lora");
+    // mode = prompt("black = b or white = w")
+    // if (mode === "b"){
+    //     color = "black" ;
+    //     }
+    //  else{
+    //     color = "white"
+    //  }   
+    // console.log(color)
+    // console.log(hld)
+
+    // for of loop 
+    // let srt 
+    // let size = 0
+    // str = "apna"
+    // for (let i of str ){
+    //     size++
+    //     console .log(i)
+
+    // }
+    // console.log(size)
+
+
+    // for of loop 
+    // const student = {
+    // name : "m.asadullah" ,
+    // age : 21,
+    // cgpa: 4,
+    // ispass: true
+    // };
+
+    // console.log ("faltu  1")
+    // for (let i in student){
+    //     console.log(i , student[i])
+    // };
+    // console.log ("faltu  2")
+    // for (let key in student){
+    //     console.log(key , student[key])
+    // }
+    // for (let i =0 ; i<101 ;i++){
+    //   if ( i % 2 ===0){
+    //     console.log(i)
+    //   }
+
+    // }
+    // let user
+    // let gam = 7
+    // user = prompt("guess the game number between 1 and 10")
+    // for (let i; user =! gam ; i++){
+    //  user = prompt("guess the game number between 1 and 10")
+    // if(user == gam){
+    //     alert("congratulation u chose right number "+ gam)
+    // }
+    // else if(user  < gam){
+    //     alert("chosen number is  smaller ")
+    // }
+    // else if(user > gam){
+    //     alert("choosen number is larger")
+    // }
+    // console.log("i runned")
+    // }
+    // let str = "loRa"  
+    // let str2 = "coll"
+    // console.log("yeh nechay wali property ha")
+    // console.log(str.length)
+    // console.log(str[3])
+    // console.log(`lora lasan ${str.length} yeh lo `)
+    // console.log(str.toUpperCase())
+    // console.log(str.toLowerCase())
+    // console.log(str.trim())
+    // console.log(str.slice(0,3))
+    // console.log(str.concat(str2))
+    // console.log(str.replace("l" , "p"))
+
+    // lec 4
+    // array and array methods
+    // let miss = [1,2,3,4,5,5,6,67]
+    // let miss2 = ["afrah" , "fatima", "alph"]
+    // let marks = [1,2,3,4,5,6]
+    // console.log(marks)
+    // console.log(marks.length)
+    // let heros  =  ["alpha","zilong" , "ceci"]
+    // console.log(heros)
+    // console.log(typeof(heros))
+    // console.log(miss2[1])
+    // miss2[1] = "asad"
+    // console.log(miss2)
+    // // string immutable , array mutable
+    // for (let i = 0 ; i <= miss2.length ; i++ ){
+    //     console.log("i is :: :: =", miss2[i])
+    // }
+    // str = "asad"
+    // for (let j = 0 ; j<= str.length ; j++){
+    //     console.log(str[j])
+    // }
+
+    // const pro = {
+    //     pro1 : "asad",
+    //     pro2 : 2468321 ,
+    //     pro3 : true 
+    // }
+
+
+    // console.log("const pro = {")
+    // for( let key in pro){
+
+    //     console.log( key  ,":",  pro[key] , ",")
+
+    // }
+    // console.log("}")
+
+    // for (let name of miss){
+    //     console.log(name)
+    // }
+    // miss2.push("asadullah")
+    // console.log(miss2)
+    //  let deleted = miss2.pop()
+    // console.log(miss2)
+    // console.log(deleted)
+    // console.log(miss2.toString())
+    // console.log(heros.concat(miss2 , miss))
+    // miss.unshift("starting main add krta ha")
+    // console.log(miss)
+    // let del = miss.shift()
+    // console.log(miss)
+    // console.log(del)
+
+
+    // console.log(miss.slice(1,3))
+    // // chage start , kitne dele krne hain in numbers ., elememt add from chage start
+    // miss.splice(1 , 2 ,"asad" ,"kastori")
+    // console.log(miss)
+    // function myfunction ( integer1) {
+
+    //     integer1 = integer1 + 1 
+    //     console.log(integer1)
+
+    // }
+    // myfunction(prompt())
+    // function sum (i , x ){
+    // l = i + x
+    // return l  
+    // }
+    // let val = sum(3,2)
+    // console.log(sum(3,4))
+
+    // const sumfun = ( i , x) =>{
+    // return i + x
+    // }
+
+    // sumfun(2,3)
+    //methods 
+    // let arr = [1,2,3,4,5,6,6,7,8]
+    // arr.forEach(function printval(val) {
+    //     console.log(val)
+    // }
+    // )
+    // arr.forEach((val) => {
+    //     console.log(val)
+    // }
+
+    // )
+
+    // let arr = [1, 2, 3, 4, 5, 6, 7, 8]
+
+    // let macroni = (value) =>{
+    //     console.log(value)
+    // }
+    // // let macron = (value) =>{
+    // //     return value ** 2
+    // // }
+
+    // let index = (valu , value) =>{
+    // console.log(value , valu )
+    // }
+    // arr.forEach( index )
+
+    // console.log(macroni)
+    // // arr.forEach(each value , index of it )
+    // let arr1 =   arr.map(macron)
+    // arr.map(macroni)
+    // console.log("\n")
+    // arr1.map(macroni)
+
+    // let even = (value) => {
+    //     // return value % 2 === 0
+    //     return value > 5
+    // }
+
+
+    // let array = arr.filter(even)
+    // console.log(array)
+// let reduce = (previous ,cur) =>{
+// // return previous + cur
+// return previous > cur ? previous : cur
+// }    
+// let rrr =arr.reduce(reduce)
+// console.log(rrr)
+
+// let check=(value) =>{return value > 4};let value =(value)=>{console.log(value)};let newarr = arr.filter(check);newarr.forEach(value)
+
+
+</script>
+
+</html>
